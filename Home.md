@@ -2,6 +2,7 @@
 
 ## What is LESS?
 The **Learning Support System**, or short **LESS** is, like the name suggests, a system which aims to help disabled persons learn the meaning and use of basic words by visualisation as well as auditory perception.
+
 It consists of a box equipped with speakers and reading device upon which objects (like a toy horse, an apple, etc.) are placed on. The device then identifies the object via an inserted chip and tells the user the correct word.
 There is also going to be a **question mode**, which challanges the user to find the correct item.
 

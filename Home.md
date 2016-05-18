@@ -11,6 +11,7 @@ There are similar offers available, however, due to lack of demand only well fun
 
 ## What's the technology behind it?
 ![](http://s32.postimg.org/q39xw0gp1/DSC02007.jpg) ![](http://s32.postimg.org/t7fjvor5x/DSC02013.jpg)
+
 The technological basis is a **Raspberry Pi**, connected to a **RFID**(radio-frequency identification) device and **speakers**.
 The code is implemented in JAVA and can be seen here on Github.
 The lingual repertoire can be expanded.

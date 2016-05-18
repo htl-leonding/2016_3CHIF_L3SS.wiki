@@ -10,6 +10,8 @@ It consists of a box equipped with speakers and reading device upon which object
 There is also going to be a **question mode**, which challanges the user to find the correct item.
 
 ## Why did we choose it?
+![](http://s32.postimg.org/x0t29ct51/give_money.png)    ![](http://s32.postimg.org/o4ia5f2it/teacher_pointing_blackboard.png)    ![](http://s32.postimg.org/6trvdeav9/kids_couple.png)*
+
 There are similar offers available, however, due to lack of demand only well funded institutions or wealthy individuals are able to acquire them, institutions who actually own these devices have a very limited amount and are able to use on very few individuals at a time.
 
 ## What's the technology behind it?
@@ -20,3 +22,8 @@ The code is implemented in JAVA and can be seen here on Github.
 The lingual repertoire can be expanded.
 
 ![](http://s32.postimg.org/t7fjvor5x/DSC02013.jpg) ![](http://s32.postimg.org/c0ii0jo1x/DSC02012.jpg) 
+
+
+
+
+*Icons made by [Freepik](http://www.freepik.com/) from www.flaticon.com 

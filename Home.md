@@ -10,7 +10,7 @@ It consists of a box equipped with speakers and reading device upon which object
 There is also going to be a **question mode**, which challanges the user to find the correct item.
 
 ## Why did we choose it?
-![](http://s32.postimg.org/x0t29ct51/give_money.png)    ![](http://s32.postimg.org/o4ia5f2it/teacher_pointing_blackboard.png)    ![](http://s32.postimg.org/6trvdeav9/kids_couple.png)*
+![](http://s32.postimg.org/x0t29ct51/give_money.png)        ![](http://s32.postimg.org/o4ia5f2it/teacher_pointing_blackboard.png)        ![](http://s32.postimg.org/6trvdeav9/kids_couple.png)*
 
 There are similar offers available, however, due to lack of demand only well funded institutions or wealthy individuals are able to acquire them, institutions who actually own these devices have a very limited amount and are able to use on very few individuals at a time.
 

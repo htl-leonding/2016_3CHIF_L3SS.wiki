@@ -26,4 +26,3 @@ The lingual repertoire can be expanded.
 
 
 
-*Icons made by [Freepik](http://www.freepik.com/) from www.flaticon.com 

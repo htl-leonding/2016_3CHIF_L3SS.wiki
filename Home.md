@@ -12,7 +12,7 @@ There is also going to be a **question mode**, which challanges the user to find
 ## Why did we choose it?
 ![](http://s32.postimg.org/x0t29ct51/give_money.png)        ![](http://s32.postimg.org/o4ia5f2it/teacher_pointing_blackboard.png)        ![](http://s32.postimg.org/6trvdeav9/kids_couple.png)*
 
-There are similar offers available, however, due to lack of demand only well funded institutions or wealthy individuals are able to acquire them, institutions who actually own these devices have a very limited amount and are able to use on very few individuals at a time.
+There are similar offers available, however, due to the small demand, the devices are very expensive and only well funded institutions or wealthy individuals are able to acquire them, institutions who actually own these devices have a very limited amount and are able to use them on very few individuals at a time.
 
 ## What's the technology behind it?
 ![](http://s32.postimg.org/q39xw0gp1/DSC02007.jpg) ![](http://s32.postimg.org/sxindhimd/java_logo.jpg)

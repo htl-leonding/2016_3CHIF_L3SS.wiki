@@ -1,5 +1,5 @@
 # LESS
-![](http://s32.postimg.org/cb4aw1091/less_logo.png)
+![](https://s14.postimg.org/j7bfjez69/icon.png)
 
 ## What is LESS?
 The **Learning Support System**, or short **LESS** is, like the name suggests, a system which aims to help disabled persons learn the meaning and use of basic words by visualisation as well as auditory perception.
